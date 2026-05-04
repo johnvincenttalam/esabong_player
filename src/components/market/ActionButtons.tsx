@@ -3,8 +3,7 @@ import { useGameStore } from "@/store/useGameStore";
 import { useSelfExclusionStatus } from "@/store/useLimitsStore";
 import { useI18n } from "@/i18n";
 import { CashOutButton } from "@/components/market/CashOutButton";
-
-const isDev = import.meta.env.DEV;
+import { isDebugMode } from "@/utils/debugMode";
 
 export function ActionButtons() {
   const placeBet = useGameStore((s) => s.placeBet);
@@ -71,7 +70,7 @@ export function ActionButtons() {
             : strings.actions.placeEntry}
         </Button>
       )}
-      {isDev && (
+      {isDebugMode && (
         <div className="grid grid-cols-2 gap-2">
           <Button
             size="md"

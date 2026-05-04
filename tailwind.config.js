@@ -62,7 +62,6 @@ export default {
           "sans-serif",
         ],
         display: [
-          "MuseoModerno",
           "Inter",
           "ui-sans-serif",
           "system-ui",
