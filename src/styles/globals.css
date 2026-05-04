@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    @apply bg-bg text-textPrimary antialiased font-sans;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl bg-surface/60 border border-muted/40;
+  }
+
+  .card-padded {
+    @apply card p-5;
+  }
+
+  .pulse-dot {
+    @apply inline-block w-1.5 h-1.5 rounded-full bg-danger;
+  }
+}
